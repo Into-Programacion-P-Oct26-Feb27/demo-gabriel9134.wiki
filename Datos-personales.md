@@ -1,12 +1,12 @@
-# lugar de nacimiento 
+## lugar de nacimiento 
 
 * Zamora,Zamora chimchipe,Ecuador 
 
-# lugar de residencia: 
+## lugar de residencia: 
 * Loja, Loja
-# colegio 
+## colegio 
 * Colegio de Bachillerato "Soberania Nacional"
-# Especialidad del colegio
+## Especialidad del colegio
 * ciencias generales 
-# Edad
+## Edad
 * 22
